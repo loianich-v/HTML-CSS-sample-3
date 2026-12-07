@@ -10,32 +10,34 @@
     <header>
       <!-- шапка-меню -->
       <div class="container-size">
-        <nav id="section-navigation">
-          <!-- logo -->
-          <a href="/"
-            ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
-          /></a>
-          <ul>
-            <li>
-              <a href="#traditions-section" class="link-style">
-                Наші традиції</a
-              >
-            </li>
-            <li>
-              <a href="#chefs-section" class="link-style"> Шеф-кухарі</a>
-            </li>
-            <li>
-              <a href="#formats-section" class="link-style"> Формати</a>
-            </li>
-            <li>
-              <a href="#contacts-section" class="link-style"> Контакти</a>
-            </li>
-          </ul>
-        </nav>
-        <!-- замовити дзвінок -->
-        <button type="button" class="button-call-order">
-          Замовити дзвінок
-        </button>
+        <div class="header-container">
+          <nav class="header-nav">
+            <!-- logo -->
+            <a href="/"
+              ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
+            /></a>
+            <ul class="header-menu">
+              <li>
+                <a href="#traditions-section" class="link-style">
+                  Наші традиції</a
+                >
+              </li>
+              <li>
+                <a href="#chefs-section" class="link-style"> Шеф-кухарі</a>
+              </li>
+              <li>
+                <a href="#formats-section" class="link-style"> Формати</a>
+              </li>
+              <li>
+                <a href="#contacts-section" class="link-style"> Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <!-- замовити дзвінок -->
+          <button type="button" class="button-call-order">
+            Замовити дзвінок
+          </button>
+        </div>
       </div>
     </header>
     <main>
@@ -60,38 +62,49 @@
       </section>
       <section class="section-size" id="traditions-section">
         <div class="container-size">
-          <h2 class="section-title traditions-title">Новий формат традицій</h2>
-          <p class="traditions-text">
-            <!-- traditions-text - don't use -->
-            <span lang="en" class="accent-primary-light uppercase"
-              >shop bakery</span
-            >
-            — це пекарня, яка взяла все найкраще, і зберегла смак традиційної
-            випічки та натуральність інгредієнтів. Ми працюємо як найвідоміші
-            мережі —
-            <span class="accent-primary-light"
-              >5 хвилин і замовлення готове.</span
-            >
-            А ще у наших пекарень стильний дизайн та висока якість
-            обслуговування!
-          </p>
-          <img
-            src="./images/baker-with-breads.jpg"
-            alt="Чоловік пекар вивозить стелаж з хлібом"
-          />
+          <div class="traditions-container">
+            <div class="traditions-text-block">
+              <h2 class="section-title traditions-title">
+                Новий формат традицій
+              </h2>
+              <p class="traditions-text">
+                <!-- traditions-text - don't use -->
+                <span lang="en" class="accent-primary-light uppercase"
+                  >shop bakery</span
+                >
+                — це пекарня, яка взяла все найкраще, і зберегла смак
+                традиційної випічки та натуральність інгредієнтів.
+              </p>
+              <p class="traditions-text max-width">
+                Ми працюємо як найвідоміші мережі —
+                <span class="accent-primary-light"
+                  >5 хвилин і замовлення готове.</span
+                >
+                А ще у наших пекарень стильний дизайн та висока якість
+                обслуговування!
+              </p>
+            </div>
+            <div class="traditions-image-block">
+              <img
+                src="./images/baker-with-breads.jpg"
+                alt="Чоловік пекар вивозить стелаж з хлібом"
+              />
+            </div>
+          </div>
         </div>
       </section>
       <!-- секція шеф-кухарів -->
       <section class="section-size" id="chefs-section">
         <div class="container-size">
-          <h2 class="section-title chefs-title">
+          <h2 class="section-title chefs-title title-center">
             Наші найкращі
             <span class="accent-secondary-dark">шеф-кухарі</span>
           </h2>
           <ul>
             <li>
               <article>
-                <h3 class="chef-title">Настя</h3>
+                <img src="./images/chef-nastya.jpg" alt="Шеф-кухар Настя" />
+                <h3 class="chef-item-title">Настя</h3>
                 <p>
                   Привіт, я Настя! Вже 10 років, я втілюю у життя цікаві та
                   смачні ідеї. Я випічу для вас найсмачніщі вироби!
@@ -100,7 +113,8 @@
             </li>
             <li>
               <article>
-                <h3 class="chef-title">Влад</h3>
+                <img src="./images/chef-vlad.jpg" alt="Шеф-кухар Влад" />
+                <h3 class="chef-item-title">Влад</h3>
                 <p>
                   Привіт, я Влад! Мій кодитерський стаж вже 18 років.
                   <span class="uppercase">Shop bakery</span>
@@ -116,10 +130,10 @@
       <!-- секція форматів -->
       <section class="section-size" id="formats-section">
         <div class="container-size">
-          <h2 class="section-title formats-title">Формати</h2>
-          <ul>
-            <li>
-              <article>
+          <h2 class="section-title formats-title title-center">Формати</h2>
+          <ul class="formats-list">
+            <li class="formats-item">
+              <article class="formats-card">
                 <h3 class="formats-card-title" lang="en">Walrus</h3>
                 <div class="formats-card-text">
                   <p>Площа: до 120 м2</p>
@@ -132,8 +146,8 @@
                 </div>
               </article>
             </li>
-            <li>
-              <article>
+            <li class="formats-item">
+              <article class="formats-card">
                 <h3 class="formats-card-title" lang="en">Horseshoe</h3>
                 <div class="formats-card-text">
                   <p>Площа: до 25 м2</p>
@@ -143,8 +157,8 @@
                 </div>
               </article>
             </li>
-            <li>
-              <article>
+            <li class="formats-item">
+              <article class="formats-card">
                 <h3 class="formats-card-title" lang="en">Handlebar</h3>
                 <div class="formats-card-text">
                   <p>Площа: до 15 м2</p>
@@ -175,51 +189,53 @@
         </div>
       </section>
     </main>
-    <footer>
+    <footer class="footer">
       <!-- шапка-меню copy футер-->
-      <div class="container-size">
-        <nav>
-          <!-- logo -->
-          <a href=""
-            ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
-          /></a>
-          <ul>
-            <li>
-              <a href="#" class="link-style"> Наші традиції</a>
-            </li>
-            <li>
-              <a href="#" class="link-style"> Шеф-кухарі</a>
-            </li>
-            <li>
-              <a href="#" class="link-style"> Формати</a>
-            </li>
-            <li>
-              <a href="#" class="link-style"> Контакти</a>
-            </li>
-          </ul>
-        </nav>
-        <address>
-          <ul>
-            <li><a href="" class="address-style">+ 38 (096) 000 00 07</a></li>
-            <li><a href="" class="address-style">shopbakery@gmail.com</a></li>
-            <li>
-              <a
-                href="https://share.google/Etxx6XdsVaSbBoJg4"
-                class="address-style"
-                >Україна, м. Київ, вул. Січових Стрільців 54</a
+      <div class="container-size footer-size">
+        <div class="footer-container">
+          <nav class="footer-nav">
+            <!-- logo -->
+            <a href=""
+              ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
+            /></a>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="link-style"> Наші традиції</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Шеф-кухарі</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Формати</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <address class="footer-address">
+            <ul>
+              <li><a href="" class="address-style">+ 38 (096) 000 00 07</a></li>
+              <li><a href="" class="address-style">shopbakery@gmail.com</a></li>
+              <li>
+                <a
+                  href="https://share.google/Etxx6XdsVaSbBoJg4"
+                  class="address-style"
+                  >Україна, м. Київ, вул. Січових Стрільців 54</a
+                >
+              </li>
+              <li><a href="">Facebook</a></li>
+              <li><a href="">Instagram</a></li>
+            </ul>
+            <div class="footer-politique">
+              <a href="" target="_blank" class="address-style"
+                >Політика конфіденційності</a
               >
-            </li>
-          </ul>
-          <ul>
-            <li><a href="">Facebook</a></li>
-            <li><a href="">Instagram</a></li>
-          </ul>
-          <a href="" target="_blank" class="address-style"
-            >Політика конфіденційності</a
-          >
-          <p class="address-copytext">&copy; 2022 Дані захищені</p>
-        </address>
-        <p><a href="#navigation-section">Up</a></p>
+              <p class="address-copytext">&copy; 2022 Дані захищені</p>
+            </div>
+          </address>
+          <!-- <p><a href="#navigation-section">Up</a></p> -->
+        </div>
       </div>
     </footer>
   </body>
