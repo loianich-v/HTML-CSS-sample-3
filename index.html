@@ -94,7 +94,7 @@
         </div>
       </section>
       <!-- секція шеф-кухарів -->
-      <section class="section-size" id="chefs-section">
+      <section class="section-size chefs-section" id="chefs-section">
         <div class="container-size">
           <h2 class="section-title chefs-title title-center">
             Наші найкращі
@@ -103,7 +103,11 @@
           <ul>
             <li>
               <article>
-                <img src="./images/chef-nastya.jpg" alt="Шеф-кухар Настя" />
+                <img
+                  class="chef-item-photo"
+                  src="./images/chef-nastya-big.jpg"
+                  alt="Шеф-кухар Настя"
+                />
                 <h3 class="chef-item-title">Настя</h3>
                 <p>
                   Привіт, я Настя! Вже 10 років, я втілюю у життя цікаві та
@@ -113,7 +117,11 @@
             </li>
             <li>
               <article>
-                <img src="./images/chef-vlad.jpg" alt="Шеф-кухар Влад" />
+                <img
+                  class="chef-item-photo"
+                  src="./images/chef-vlad-big.jpg"
+                  alt="Шеф-кухар Влад"
+                />
                 <h3 class="chef-item-title">Влад</h3>
                 <p>
                   Привіт, я Влад! Мій кодитерський стаж вже 18 років.
@@ -131,6 +139,11 @@
       <section class="section-size" id="formats-section">
         <div class="container-size">
           <h2 class="section-title formats-title title-center">Формати</h2>
+          <button class="carousel-button" type="button">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#icon-arrow"></use>
+            </svg>
+          </button>
           <ul class="formats-list">
             <li class="formats-item">
               <article class="formats-card">
@@ -169,6 +182,11 @@
               </article>
             </li>
           </ul>
+          <button class="carousel-button" type="button">
+            <svg width="16" height="16">
+              <use href="./images/icons.svg#icon-arrow"></use>
+            </svg>
+          </button>
         </div>
       </section>
       <!-- секція карта, форма замовити дзвінок -->
@@ -191,28 +209,29 @@
     </main>
     <footer class="footer">
       <!-- шапка-меню copy футер-->
-      <div class="container-size footer-size">
+      <div class="container-size">
         <div class="footer-container">
-          <nav class="footer-nav">
+          <div class="footer-nav">
             <!-- logo -->
             <a href=""
               ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
             /></a>
-            <ul class="footer-list">
-              <li>
-                <a href="#" class="link-style"> Наші традиції</a>
-              </li>
-              <li>
-                <a href="#" class="link-style"> Шеф-кухарі</a>
-              </li>
-              <li>
-                <a href="#" class="link-style"> Формати</a>
-              </li>
-              <li>
-                <a href="#" class="link-style"> Контакти</a>
-              </li>
-            </ul>
-          </nav>
+            <nav>
+              <ul>
+                <li>
+                  <a href="#" class="link-style"> Наші традиції</a>
+                </li>
+                <li>
+                  <a href="#" class="link-style"> Шеф-кухарі</a>
+                </li>
+                <li>
+                  <a href="#" class="link-style"> Формати</a>
+                </li>
+                <li>
+                  <a href="#" class="link-style"> Контакти</a>
+                </li>
+              </ul>
+            </nav></div>
           <address class="footer-address">
             <ul>
               <li><a href="" class="address-style">+ 38 (096) 000 00 07</a></li>
@@ -221,11 +240,24 @@
                 <a
                   href="https://share.google/Etxx6XdsVaSbBoJg4"
                   class="address-style"
-                  >Україна, м. Київ, вул. Січових Стрільців 54</a
+                  >Україна, м. Київ, </br> вул. Січових Стрільців 54</a
                 >
               </li>
-              <li><a href="">Facebook</a></li>
-              <li><a href="">Instagram</a></li>
+              <li>
+                <a href="#" class="footer-social-icons">
+                  <svg width="32" height="32">
+                    <use href="./images/icons.svg#icon-facebook"></use>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="" class="footer-social-icons">
+                  <svg width="32" height="32">
+                    <use href="./images/icons.svg#icon-instagram"></use>
+                    >
+                  </svg>
+                </a>
+              </li>
             </ul>
             <div class="footer-politique">
               <a href="" target="_blank" class="address-style"
