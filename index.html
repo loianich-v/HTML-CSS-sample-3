@@ -100,36 +100,42 @@
             Наші найкращі
             <span class="accent-secondary-dark">шеф-кухарі</span>
           </h2>
-          <ul>
-            <li>
-              <article>
+          <ul class="chefs-list">
+            <li class="chef-item">
+              <article class="chef-article">
                 <img
                   class="chef-item-photo"
                   src="./images/chef-nastya-big.jpg"
                   alt="Шеф-кухар Настя"
                 />
-                <h3 class="chef-item-title">Настя</h3>
-                <p>
-                  Привіт, я Настя! Вже 10 років, я втілюю у життя цікаві та
-                  смачні ідеї. Я випічу для вас найсмачніщі вироби!
-                </p>
+                <div class="chef-item-text-block">
+                  <h3 class="chef-item-title">Настя</h3>
+                  <p>Привіт, я Настя!</p>
+                  <p>
+                    Вже 10 років, я втілюю<br />у життя цікаві та смачні ідеї.
+                  </p>
+                  <p>Я випічу для вас найсмачніщі вироби!</p>
+                </div>
               </article>
             </li>
-            <li>
-              <article>
+            <li class="chef-item">
+              <article class="chef-article">
                 <img
                   class="chef-item-photo"
                   src="./images/chef-vlad-big.jpg"
                   alt="Шеф-кухар Влад"
                 />
-                <h3 class="chef-item-title">Влад</h3>
-                <p>
-                  Привіт, я Влад! Мій кодитерський стаж вже 18 років.
-                  <span class="uppercase">Shop bakery</span>
-                  - це наша любов, з якою ми ділимось кожен раз з Вами через
-                  нашу випічку! Я зроблю для вас унікальну начинку на будь який
-                  смак!
-                </p>
+                <div class="chef-item-text-block">
+                  <h3 class="chef-item-title">Влад</h3>
+                  <p>Привіт, я Влад!</p>
+                  <p>
+                    Мій кодитерський стаж вже 18 років.
+                    <span class="uppercase">Shop bakery</span>
+                    - це наша любов, з якою ми ділимось кожен раз з Вами через
+                    нашу випічку!
+                  </p>
+                  <p>Я зроблю для вас унікальну начинку на будь який смак!</p>
+                </div>
               </article>
             </li>
           </ul>
@@ -139,71 +145,87 @@
       <section class="section-size" id="formats-section">
         <div class="container-size">
           <h2 class="section-title formats-title title-center">Формати</h2>
-          <button class="carousel-button" type="button">
-            <svg width="16" height="16">
-              <use href="./images/icons.svg#icon-arrow"></use>
-            </svg>
-          </button>
-          <ul class="formats-list">
-            <li class="formats-item">
-              <article class="formats-card">
-                <h3 class="formats-card-title" lang="en">Walrus</h3>
-                <div class="formats-card-text">
-                  <p>Площа: до 120 м2</p>
-                  <p>Меню: розширене меню</p>
-                  <p>
-                    Штат: 2 продавці-касири, 2 пекарі, 2 помічники пекаря, 2
-                    офіціанти-різнороби
-                  </p>
-                  <p>Посадкові місця: є</p>
-                </div>
-              </article>
-            </li>
-            <li class="formats-item">
-              <article class="formats-card">
-                <h3 class="formats-card-title" lang="en">Horseshoe</h3>
-                <div class="formats-card-text">
-                  <p>Площа: до 25 м2</p>
-                  <p>Меню: найпопулярніші позиції меню</p>
-                  <p>Штат: 2 продавці-касири, 2 пекарі, 1 помічник пекаря</p>
-                  <p>Посадкові місця: відсутні</p>
-                </div>
-              </article>
-            </li>
-            <li class="formats-item">
-              <article class="formats-card">
-                <h3 class="formats-card-title" lang="en">Handlebar</h3>
-                <div class="formats-card-text">
-                  <p>Площа: до 15 м2</p>
-                  <p>Меню: найпопулярніші позиції меню</p>
-                  <p>Штат: 1 продавець, 1 пекар, 1 помічник пекаря</p>
-                  <p>Посадкові місця: відсутні</p>
-                </div>
-              </article>
-            </li>
-          </ul>
-          <button class="carousel-button" type="button">
-            <svg width="16" height="16">
-              <use href="./images/icons.svg#icon-arrow"></use>
-            </svg>
-          </button>
+          <div class="formats-container">
+            <button class="carousel-button" type="button">
+              <svg width="16" height="16">
+                <use href="./images/icons.svg#icon-arrow"></use>
+              </svg>
+            </button>
+            <ul class="formats-list">
+              <li class="formats-item">
+                <article class="formats-card">
+                  <!-- add to vertical align card content <div class="formats-card-align"> -->
+                  <div class="formats-card-align">
+                    <h3 class="formats-card-title" lang="en">Walrus</h3>
+                    <div class="formats-card-text">
+                      <p>Площа: до 120 м2</p>
+                      <p>Меню: розширене меню</p>
+                      <p>
+                        Штат: 2 продавці-касири, 2 пекарі, 2 помічники пекаря, 2
+                        офіціанти-різнороби
+                      </p>
+                      <p>Посадкові місця: є</p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="formats-item">
+                <article class="formats-card">
+                  <div class="formats-card-align">
+                    <h3 class="formats-card-title" lang="en">Horseshoe</h3>
+                    <div class="formats-card-text">
+                      <p>Площа: до 25 м2</p>
+                      <p>Меню: найпопулярніші позиції меню</p>
+                      <p>
+                        Штат: 2 продавці-касири, 2 пекарі, 1 помічник пекаря
+                      </p>
+                      <p>Посадкові місця: відсутні</p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+              <li class="formats-item">
+                <article class="formats-card">
+                  <div class="formats-card-align">
+                    <h3 class="formats-card-title" lang="en">Handlebar</h3>
+                    <div class="formats-card-text">
+                      <p>Площа: до 15 м2</p>
+                      <p>Меню: найпопулярніші позиції меню</p>
+                      <p>Штат: 1 продавець, 1 пекар, 1 помічник пекаря</p>
+                      <p>Посадкові місця: відсутні</p>
+                    </div>
+                  </div>
+                </article>
+              </li>
+            </ul>
+            <button class="carousel-button" type="button">
+              <svg width="16" height="16">
+                <use href="./images/icons.svg#icon-arrow"></use>
+              </svg>
+            </button>
+          </div>
         </div>
       </section>
       <!-- секція карта, форма замовити дзвінок -->
-      <section class="section-size" id="contacts-section">
+      <section class="section-size contacts-section" id="contacts-section">
         <div class="container-size">
-          <h2 class="section-title contacts-title">
-            Приєднуйся до мережі пекарень
-          </h2>
-          <p>Заповни форму, щоб ми звʼязались з тобою!</p>
-          <iframe
-            class="map-size"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1636304352746!2d30.48869837655743!3d50.45667757159345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce637c006b2d%3A0xaf86385f19996ff0!2z0LLRg9C70LjRhtGPINCh0ZbRh9C-0LLQuNGFINCh0YLRgNGW0LvRjNGG0ZbQsiwgNTQsINCa0LjRl9CyLCAwMjAwMA!5e0!3m2!1suk!2sua!4v1795630573486!5m2!1suk!2sua"
-            style="border: 0; border-radius: 5%"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-          ></iframe>
+          <div class="contacts-container">
+            <div class="contacts-form">
+              <h2 class="section-title contacts-title">
+                Приєднуйся до мережі пекарень
+              </h2>
+              <!-- form -->
+              <p>Заповни форму, щоб ми звʼязались з тобою!</p>
+            </div>
+            <iframe
+              class="contacts-map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1636304352746!2d30.48869837655743!3d50.45667757159345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce637c006b2d%3A0xaf86385f19996ff0!2z0LLRg9C70LjRhtGPINCh0ZbRh9C-0LLQuNGFINCh0YLRgNGW0LvRjNGG0ZbQsiwgNTQsINCa0LjRl9CyLCAwMjAwMA!5e0!3m2!1suk!2sua!4v1795630573486!5m2!1suk!2sua"
+              style="border: 0; border-radius: 1rem"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
         </div>
       </section>
     </main>
@@ -211,50 +233,48 @@
       <!-- шапка-меню copy футер-->
       <div class="container-size">
         <div class="footer-container">
-          <div class="footer-nav">
-            <!-- logo -->
-            <a href=""
+          <!-- logo -->
+          <nav class="footer-nav">
+            <a href="" class="footer-logo"
               ><img src="./images/logo-bakery.svg" alt="Лого сучасної пекарні"
             /></a>
-            <nav>
-              <ul>
-                <li>
-                  <a href="#" class="link-style"> Наші традиції</a>
-                </li>
-                <li>
-                  <a href="#" class="link-style"> Шеф-кухарі</a>
-                </li>
-                <li>
-                  <a href="#" class="link-style"> Формати</a>
-                </li>
-                <li>
-                  <a href="#" class="link-style"> Контакти</a>
-                </li>
-              </ul>
-            </nav></div>
-          <address class="footer-address">
-            <ul>
+            <ul class="footer-menu">
+              <li>
+                <a href="#" class="link-style"> Наші традиції</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Шеф-кухарі</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Формати</a>
+              </li>
+              <li>
+                <a href="#" class="link-style"> Контакти</a>
+              </li>
+            </ul>
+          </nav>
+          <address class="address">
+            <ul class="address-list">
               <li><a href="" class="address-style">+ 38 (096) 000 00 07</a></li>
               <li><a href="" class="address-style">shopbakery@gmail.com</a></li>
               <li>
                 <a
                   href="https://share.google/Etxx6XdsVaSbBoJg4"
                   class="address-style"
-                  >Україна, м. Київ, </br> вул. Січових Стрільців 54</a
+                  >Україна, м. Київ, вул. Січових Стрільців 54</a
                 >
               </li>
               <li>
-                <a href="#" class="footer-social-icons">
+                <a href="#" class="address-social-icons">
                   <svg width="32" height="32">
                     <use href="./images/icons.svg#icon-facebook"></use>
                   </svg>
                 </a>
               </li>
               <li>
-                <a href="" class="footer-social-icons">
+                <a href="" class="address-social-icons">
                   <svg width="32" height="32">
                     <use href="./images/icons.svg#icon-instagram"></use>
-                    >
                   </svg>
                 </a>
               </li>
